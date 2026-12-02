@@ -1,0 +1,10 @@
+path: C:/Users/Admin/Desktop/Nhan Dien Khuon Mat/dataset
+
+train: images/train
+val: images/val
+
+names:
+  0: ChauThuyDung
+  1: HoangVanDan
+  2: MaBaNam
+  3: MaThiHien

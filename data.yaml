@@ -1,0 +1,12 @@
+path: C:/Users/Admin/Desktop/Nhan Dien Khuon Mat
+
+train: images/train_split
+val: images/val
+
+nc: 4
+
+names:
+  0: ChauThuyDung
+  1: HoangVanDan
+  2: MaBaNam
+  3: MaThiHien
